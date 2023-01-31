@@ -6,7 +6,6 @@
 6. # Backtracking
 
 
-### date               Topic   
-           ***
+### Date.........................  Topic   
      
 01-2-2023   ---------->>       Precomputation-Hashing 
