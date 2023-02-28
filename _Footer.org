@@ -10,3 +10,6 @@
      
 01-2-2023   ---------->>       Precomputation-Hashing 
 02-2-2023------------>>        Prefix sum 
+in February I solve almost 50 problems if the different platform 
+
+now March 2023 goal is almost 70 problems 
